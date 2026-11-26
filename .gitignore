@@ -7,10 +7,14 @@ __pycache__/
 .coverage
 logs/
 node_modules
-.env
-.vscode/
 
 # Generated dataset files
 pipeline/data/raw/*.csv
 pipeline/data/cleaned/*.csv
 pipeline/data/quarantined/*.csv
+
+# Generated dataset files
+pipeline/data/raw/*.csv
+pipeline/data/cleaned/*.csv
+pipeline/data/quarantined/*.csv
+config.bat
