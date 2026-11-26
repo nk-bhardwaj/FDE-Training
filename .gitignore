@@ -7,8 +7,6 @@ __pycache__/
 .coverage
 logs/
 node_modules
-.env
-.vscode/
 
 # Generated dataset files
 pipeline/data/raw/*.csv
@@ -18,3 +16,4 @@ pipeline/data/quarantined/*.csv
 airflow/logs/
 airflow/config/
 airflow/.env
+config.bat
