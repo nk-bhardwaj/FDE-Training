@@ -8,6 +8,7 @@ __pycache__/
 logs/
 node_modules
 .env
+.vscode
 # Generated dataset files
 pipeline/data/raw/*.csv
 pipeline/data/cleaned/*.csv
