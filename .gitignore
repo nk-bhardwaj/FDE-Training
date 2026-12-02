@@ -12,11 +12,7 @@ node_modules
 pipeline/data/raw/*.csv
 pipeline/data/cleaned/*.csv
 pipeline/data/quarantined/*.csv
-<<<<<<< Updated upstream
-=======
-
 airflow/logs/
 airflow/config/
 airflow/.env
 opencode.json
->>>>>>> Stashed changes
